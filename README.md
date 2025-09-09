@@ -23,7 +23,7 @@ A Next.js application that provides AI-powered personalized career advice and ro
 - **AI Integration**: Google Gemini API (more accessible than Vertex AI)
 - **Deployment**: Vercel-compatible serverless functions
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -53,7 +53,7 @@ npm run dev
 
 4. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## 🔧 Configuration
+## Configuration
 
 ### Environment Variables
 
